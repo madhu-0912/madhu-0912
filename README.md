@@ -5,7 +5,7 @@
 
 I turn messy real-world data from robots and sensors into answers people act on, and build the pipelines, platforms and tools that make those answers fast and trustworthy.
 
-**[Portfolio → madhu-0912.github.io](https://madhu-0912.github.io)** · [LinkedIn](https://www.linkedin.com/in/madhu-sudhan-reddy-puppala/) · msrpuppala@gmail.com
+**[Portfolio → madhu-0912.github.io](https://madhu-0912.github.io)** · [LinkedIn](https://www.linkedin.com/in/madhu-sudhan-reddy-puppala/) · puppala.madhusudhan6@gmail.com
 </div>
 
 ## What I work on
